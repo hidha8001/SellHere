@@ -58,3 +58,9 @@ npm run lint
 4. Every push to `main` runs `.github/workflows/deploy.yml`, which executes `npm install`, `npm run build`, and publishes `dist/` to GitHub Pages.
 
 Routing uses `HashRouter` and Vite is configured with `base: './'`, so deep links and page refreshes work seamlessly under any GitHub Pages repository subpath.
+
+### Fixing a Blank Page on GitHub Pages
+
+- Confirm **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**, not **Deploy from a branch** (serving the raw root `index.html` references unbuilt `./src/main.tsx` and produces a blank screen).
+- Check the **Actions** tab and confirm **Deploy to GitHub Pages** succeeded using Node 22.
+- Confirm your browser loads `./assets/index-*.js` and `./assets/index-*.css` without 404 errors in DevTools → Console/Network.
