@@ -22,9 +22,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     }`;
 
   return (
-    <div className="flex min-h-screen flex-col bg-white text-[#0B192C]">
+    <div className="flex min-h-screen flex-col bg-[#E9DDF5] text-[#0B192C]">
       {/* Header follows the strict 3-zone top bar contract */}
-      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-sm">
+      <header className="sticky top-0 z-40 border-b border-[#CBB8E0] bg-[#E9DDF5]/95 backdrop-blur-sm">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
           {/* Zone 1: Single-line Brand Wordmark */}
           <Link
@@ -80,7 +80,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         {mobileOpen && (
           <nav
             aria-label="Mobile navigation"
-            className="border-t border-slate-200 bg-white px-4 pb-5 pt-2 md:hidden"
+            className="border-t border-[#CBB8E0] bg-[#E9DDF5] px-4 pb-5 pt-2 md:hidden"
           >
             <Link to="/" onClick={() => setMobileOpen(false)} className={mobileLinkClass('/')}>
               Home
@@ -166,7 +166,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       )}
 
       {/* Footer */}
-      <footer className="bg-[#0B192C] text-slate-200">
+      <footer className="bg-[#2B144A] text-purple-100">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
             <div className="md:col-span-4">

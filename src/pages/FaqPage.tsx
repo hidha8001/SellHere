@@ -30,8 +30,8 @@ export default function FaqPage() {
   }, [category, query]);
 
   return (
-    <div className="animate-fade-up min-h-[calc(100vh-4rem)] bg-[#F7F8FA]">
-      <div className="border-b border-slate-200 bg-white">
+    <div className="animate-fade-up min-h-[calc(100vh-4rem)] bg-[#E9DDF5]">
+      <div className="border-b border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
           <p className="text-xs font-medium tracking-wide text-[#967238]">Help &amp; guidance</p>
           <h1 className="mt-1.5 text-3xl font-semibold tracking-tight text-[#0B192C] sm:text-4xl">

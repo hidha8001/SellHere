@@ -37,7 +37,7 @@ export default function HomePage() {
   return (
     <div className="animate-fade-up">
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-[#071120] text-white">
+      <section className="relative overflow-hidden bg-[#1E0D36] text-white">
         <div className="absolute inset-0">
           <img
             src={HERO_IMAGE}
@@ -45,8 +45,8 @@ export default function HomePage() {
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover object-[70%_center]"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#071120]/95 via-[#071120]/78 to-[#071120]/25" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#071120]/75 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1E0D36]/95 via-[#2B144A]/78 to-[#1E0D36]/25" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1E0D36]/75 via-transparent to-transparent" />
         </div>
 
         <div className="relative mx-auto flex min-h-[540px] max-w-7xl flex-col justify-center px-4 py-20 sm:px-6 lg:min-h-[610px] lg:px-8">
@@ -176,7 +176,7 @@ export default function HomePage() {
       </section>
 
       {/* Featured Vehicles */}
-      <section className="border-y border-slate-200/80 bg-[#F7F8FA]">
+      <section className="border-y border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -230,7 +230,7 @@ export default function HomePage() {
       </section>
 
       {/* Testimonials */}
-      <section className="border-t border-slate-200/80 bg-[#0B192C] text-white">
+      <section className="border-t border-[#CBB8E0] bg-[#2B144A] text-white">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>

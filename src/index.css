@@ -19,7 +19,7 @@
   html {
     font-family: var(--font-sans);
     color: var(--color-navy-900);
-    background-color: #ffffff;
+    background-color: #e9ddf5;
     scroll-behavior: smooth;
   }
 

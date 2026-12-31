@@ -64,8 +64,8 @@ export default function ComparePage() {
   });
 
   return (
-    <div className="animate-fade-up min-h-[calc(100vh-4rem)] bg-[#F7F8FA]">
-      <div className="border-b border-slate-200 bg-white">
+    <div className="animate-fade-up min-h-[calc(100vh-4rem)] bg-[#E9DDF5]">
+      <div className="border-b border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-4 py-10 sm:flex-row sm:items-end sm:px-6 lg:px-8">
           <div>
             <p className="text-xs font-medium tracking-wide text-[#967238]">Side by side</p>

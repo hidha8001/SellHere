@@ -121,9 +121,9 @@ export default function VehicleDetailPage() {
   ];
 
   return (
-    <div className="animate-fade-up bg-white">
+    <div className="animate-fade-up bg-[#E9DDF5]">
       {/* Breadcrumb Bar */}
-      <div className="border-b border-slate-200 bg-[#F7F8FA]">
+      <div className="border-b border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-3.5 text-xs text-slate-500 sm:px-6 lg:px-8">
           <Link to="/" className="hover:text-[#0B192C]">
             Home
@@ -356,7 +356,7 @@ export default function VehicleDetailPage() {
       </section>
 
       {/* Specifications & EMI Calculator */}
-      <section className="border-y border-slate-200 bg-[#F7F8FA]">
+      <section className="border-y border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
             {/* Specifications */}

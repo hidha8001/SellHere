@@ -5,9 +5,9 @@ import { SHOWROOM_LOCATIONS, VALUE_PILLARS } from '../data/content';
 
 export default function AboutPage() {
   return (
-    <div className="animate-fade-up bg-white">
+    <div className="animate-fade-up bg-[#E9DDF5]">
       {/* Header */}
-      <section className="border-b border-slate-200 bg-[#0B192C] text-white">
+      <section className="border-b border-[#CBB8E0] bg-[#2B144A] text-white">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
           <p className="text-xs font-medium tracking-wide text-[#CCA868]">About SellHere</p>
           <h1 className="mt-2 max-w-2xl text-3xl font-semibold tracking-tight text-white sm:text-5xl">
@@ -71,7 +71,7 @@ export default function AboutPage() {
       </section>
 
       {/* Catalog Summary Strip */}
-      <section className="border-y border-slate-200 bg-[#F7F8FA]">
+      <section className="border-y border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8">
           <div>
             <p className="text-3xl font-semibold text-[#0B192C] tabular-nums">{VEHICLES.length}</p>
@@ -111,7 +111,7 @@ export default function AboutPage() {
       </section>
 
       {/* Showrooms */}
-      <section className="border-t border-slate-200 bg-[#F7F8FA]">
+      <section className="border-t border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <h2 className="text-2xl font-semibold tracking-tight text-[#0B192C] sm:text-3xl">

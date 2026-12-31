@@ -285,9 +285,9 @@ export default function VehiclesPage() {
   );
 
   return (
-    <div className="animate-fade-up bg-[#F7F8FA] min-h-[calc(100vh-4rem)]">
+    <div className="animate-fade-up bg-[#E9DDF5] min-h-[calc(100vh-4rem)]">
       {/* Page Header */}
-      <div className="border-b border-slate-200 bg-white">
+      <div className="border-b border-[#CBB8E0] bg-[#DDD0EE]">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
           <p className="text-xs font-medium tracking-wide text-[#967238]">SellHere inventory</p>
           <div className="mt-1.5 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">

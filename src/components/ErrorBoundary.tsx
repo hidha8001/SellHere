@@ -34,7 +34,7 @@ export default class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBo
   render() {
     if (this.state.hasError) {
       return (
-        <div className="flex min-h-screen flex-col items-center justify-center bg-white px-6 py-16 text-center text-[#0B192C]">
+        <div className="flex min-h-screen flex-col items-center justify-center bg-[#E9DDF5] px-6 py-16 text-center text-[#0B192C]">
           <p className="text-xs font-medium tracking-wide text-[#967238]">SellHere</p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight">Something went wrong</h1>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-600">
