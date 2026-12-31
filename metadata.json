@@ -1,0 +1,6 @@
+{
+  "name": "SellHere",
+  "description": "Curated marketplace for new and inspected pre-owned cars, motorcycles, and scooters across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
